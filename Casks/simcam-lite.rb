@@ -1,6 +1,6 @@
 cask "simcam-lite" do
-  version "0.2.9"
-  sha256 "d2e8ae5a44474d75b1519545ebb6b66adc9c7d70c656ec20197631119dbda654"
+  version "0.2.10"
+  sha256 "67981425fc6090fe58ea75f82675bdd97ae8d5e642f10a8f44f8748ce2dd3709"
 
   url "https://github.com/huyhunhngc/simulator-camera/releases/download/v#{version}/SimCamLite-#{version}.dmg"
   name "SimCam Lite"
